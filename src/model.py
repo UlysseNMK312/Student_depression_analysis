@@ -15,8 +15,10 @@ try :
     X_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\x_test.csv')
     y_train = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_train.csv')
     y_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_test.csv')
-    # print(X_train.head())
-    # print(X_test)
+    print(X_train.dtypes.count())
+    print(X_test.dtypes.count())
+    print(y_train.dtypes.count())
+    print(y_test.dtypes.count())
 
 except FileNotFoundError:
     print("File not found")
