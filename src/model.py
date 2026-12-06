@@ -15,9 +15,20 @@ try :
     X_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\x_test.csv')
     y_train = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_train.csv')
     y_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_test.csv')
-    print(X_train.head())
-    print(X_test)
+    # print(X_train.head())
+    # print(X_test)
 
 except FileNotFoundError:
     print("File not found")
+
+# creation du modele
+
+lr = LinearRegression()
+lr.fit(X_train, y_train)
+
+print("Score : ", lr.score(X_test, y_test))
+
+
+
+
 
