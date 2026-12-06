@@ -12,9 +12,11 @@ from sklearn.linear_model import LinearRegression
 
 try :
     X_train = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\x_train.csv')
-    x_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\x_train.csv')
+    X_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\x_test.csv')
+    y_train = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_train.csv')
+    y_test  = pd.read_csv(r'D:\Documents\self learning\ML\Student Depression\Student_depression_analysis\data\processed\y_test.csv')
     print(X_train.head())
-    print(x_test)
+    print(X_test)
 
 except FileNotFoundError:
     print("File not found")
